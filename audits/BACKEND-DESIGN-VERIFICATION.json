@@ -1,0 +1,718 @@
+{
+  "created": "2026-10-25",
+  "runtime": "v26.12.1",
+  "packageStructure": {
+    "ok": true,
+    "files": 36,
+    "skills": 22,
+    "specialists": 21,
+    "references": 9,
+    "localLinks": 156,
+    "issues": []
+  },
+  "creatorSuite": {
+    "command": "node --test backend-design/scripts/evaluate-release-gate.test.mjs backend-design/scripts/validate-package.test.mjs",
+    "tests": 36,
+    "passed": 36,
+    "failed": 0,
+    "boundary": "Synthetic helper/documentation checks, not a backend application review"
+  },
+  "independent": {
+    "dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\independent-backend-recheck-9X9PlW",
+    "node": "v26.12.1",
+    "hashes": {
+      "scripts/evaluate-release-gate.mjs": "e7b7da45c8b6cbb0c5dad3828cdbcce85b73c2fec1cf2b01c91645172084f224",
+      "scripts/validate-package.mjs": "d71f4878cb47d544238132b5eec8c07172a5e8d902e6802ea0860a1d4863d94e",
+      "references/security-release-gate.md": "d7625d6d2d3318e83bab4806aff183917f9e58a1a9806d5d4c4d2117a62bdb36"
+    },
+    "sourceUnchanged": true,
+    "results": [
+      {
+        "name": "baseline",
+        "expected": 0,
+        "assessment": "PASS WITH EVIDENCE",
+        "exitCode": 0,
+        "issues": [],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 7,
+          "historicalChecks": 0,
+          "findings": 0,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "open-high",
+        "expected": 1,
+        "assessment": "FAIL",
+        "exitCode": 1,
+        "issues": [
+          "findings[0]: confirmed blocking finding remains unaccepted and unresolved"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 7,
+          "historicalChecks": 0,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "missing-runtime",
+        "expected": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "domain manual-runtime: required current evidence missing"
+        ],
+        "counts": {
+          "checks": 6,
+          "currentChecks": 6,
+          "historicalChecks": 0,
+          "findings": 0,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "blocked-runtime",
+        "expected": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "checks[5]: required verification missing",
+          "domain manual-runtime: required current evidence missing"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 7,
+          "historicalChecks": 0,
+          "findings": 0,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "stale-source-review",
+        "expected": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "checks[0]: evidence snapshot does not match",
+          "domain manual-review: required current evidence missing",
+          "manual-review: declared inspected scope is not covered by source-review records"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 7,
+          "historicalChecks": 0,
+          "findings": 0,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "zero-tests",
+        "expected": 64,
+        "assessment": "INVALID RECORD",
+        "exitCode": 64,
+        "issues": [
+          "checks[6].testCount: invalid executed count"
+        ],
+        "counts": {},
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "uncovered-manual-scope",
+        "expected": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "manual-review: declared inspected scope is not covered by source-review records"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 7,
+          "historicalChecks": 0,
+          "findings": 0,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "same-author-fix",
+        "expected": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "findings[0]: verifier is the implementation author"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 7,
+          "historicalChecks": 0,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "fixed-original-historic-failure",
+        "expected": 1,
+        "assessment": "FAIL",
+        "exitCode": 1,
+        "issues": [
+          "checks[7]: required control failed without a linked valid exception",
+          "checks[7]: evidence snapshot does not match"
+        ],
+        "counts": {
+          "checks": 8,
+          "currentChecks": 8,
+          "historicalChecks": 0,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "fixed-original-current-failure",
+        "expected": 1,
+        "assessment": "FAIL",
+        "exitCode": 1,
+        "issues": [
+          "checks[7]: required control failed without a linked valid exception"
+        ],
+        "counts": {
+          "checks": 8,
+          "currentChecks": 8,
+          "historicalChecks": 0,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "synthetic-acceptance-branch",
+        "expected": 3,
+        "assessment": "CONDITIONAL RISK ACCEPTANCE",
+        "exitCode": 3,
+        "issues": [
+          "Scoped human risk acceptance asserted; validate authority/decision artifacts externally. This is not an unqualified pass."
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 7,
+          "historicalChecks": 0,
+          "findings": 1,
+          "acceptedFindings": 1
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "expired-acceptance",
+        "expected": 1,
+        "assessment": "FAIL",
+        "exitCode": 1,
+        "issues": [
+          "findings[0]: confirmed blocking finding remains unaccepted and unresolved",
+          "acceptance: stale revision or expired decision"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 7,
+          "historicalChecks": 0,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "machine-acceptance",
+        "expected": 64,
+        "assessment": "INVALID RECORD",
+        "exitCode": 64,
+        "issues": [
+          "acceptances[0].approvedByType: a claimed authorized human decision is required; verify it externally"
+        ],
+        "counts": {},
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "nonexistent-calendar-date",
+        "expected": 64,
+        "assessment": "INVALID RECORD",
+        "exitCode": 64,
+        "issues": [
+          "acceptances[0].expiresAt: valid UTC ISO timestamp required"
+        ],
+        "counts": {},
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "nonblocking-open-no-rationale",
+        "expected": 64,
+        "assessment": "INVALID RECORD",
+        "exitCode": 64,
+        "issues": [
+          "findings[0].nonBlockingReason: nonempty text required"
+        ],
+        "counts": {},
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "unrelated-acceptance-failure-with-rationale",
+        "expected": 1,
+        "assessment": "FAIL",
+        "exitCode": 1,
+        "issues": [
+          "checks[1]: required control failed without a linked valid exception",
+          "domain authorization-data: required current evidence missing"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 7,
+          "historicalChecks": 0,
+          "findings": 2,
+          "acceptedFindings": 1
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "verified-fix-retains-original-history",
+        "expected": 0,
+        "assessment": "PASS WITH EVIDENCE",
+        "exitCode": 0,
+        "issues": [],
+        "counts": {
+          "checks": 8,
+          "currentChecks": 7,
+          "historicalChecks": 1,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "current-required-failure-remains-blocking",
+        "expected": 1,
+        "assessment": "FAIL",
+        "exitCode": 1,
+        "issues": [
+          "checks[7]: required control failed without a linked valid exception"
+        ],
+        "counts": {
+          "checks": 8,
+          "currentChecks": 8,
+          "historicalChecks": 0,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "current-failure-cannot-be-historical",
+        "expected": 64,
+        "assessment": "INVALID RECORD",
+        "exitCode": 64,
+        "issues": [
+          "checks[7].historical: only explicitly superseded, non-required evidence from a different snapshot can be historical"
+        ],
+        "counts": {},
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "historical-check-cannot-remain-required",
+        "expected": 64,
+        "assessment": "INVALID RECORD",
+        "exitCode": 64,
+        "issues": [
+          "checks[7].historical: only explicitly superseded, non-required evidence from a different snapshot can be historical"
+        ],
+        "counts": {},
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "historical-flag-must-be-boolean",
+        "expected": 64,
+        "assessment": "INVALID RECORD",
+        "exitCode": 64,
+        "issues": [
+          "checks[7].historical: boolean required",
+          "checks[7].required: high-risk domain evidence must be required"
+        ],
+        "counts": {},
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "history-cannot-cover-manual-review",
+        "expected": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "domain manual-review: required current evidence missing",
+          "manual-review: declared inspected scope is not covered by source-review records"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 6,
+          "historicalChecks": 1,
+          "findings": 0,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "history-cannot-cover-authorization-data",
+        "expected": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "domain authorization-data: required current evidence missing"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 6,
+          "historicalChecks": 1,
+          "findings": 0,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "history-cannot-cover-input-output-database",
+        "expected": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "domain input-output-database: required current evidence missing"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 6,
+          "historicalChecks": 1,
+          "findings": 0,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "history-cannot-cover-rate-resources",
+        "expected": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "domain rate-resources: required current evidence missing"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 6,
+          "historicalChecks": 1,
+          "findings": 0,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "history-cannot-cover-secrets-configuration",
+        "expected": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "domain secrets-configuration: required current evidence missing"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 6,
+          "historicalChecks": 1,
+          "findings": 0,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "history-cannot-cover-manual-runtime",
+        "expected": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "domain manual-runtime: required current evidence missing"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 6,
+          "historicalChecks": 1,
+          "findings": 0,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "history-cannot-cover-automated-security",
+        "expected": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "domain automated-security: required current evidence missing"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 6,
+          "historicalChecks": 1,
+          "findings": 0,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "history-cannot-verify-fix",
+        "expected": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "findings[0]: runtime/automated fix verification missing or not current/passed"
+        ],
+        "counts": {
+          "checks": 9,
+          "currentChecks": 7,
+          "historicalChecks": 2,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "historical-failure-does-not-dismiss-open-high",
+        "expected": 1,
+        "assessment": "FAIL",
+        "exitCode": 1,
+        "issues": [
+          "findings[0]: confirmed blocking finding remains unaccepted and unresolved"
+        ],
+        "counts": {
+          "checks": 8,
+          "currentChecks": 7,
+          "historicalChecks": 1,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "low-missing-rationale",
+        "expected": 64,
+        "assessment": "INVALID RECORD",
+        "exitCode": 64,
+        "issues": [
+          "findings[0].nonBlockingReason: nonempty text required"
+        ],
+        "counts": {},
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "low-documented-rationale",
+        "expected": 0,
+        "assessment": "PASS WITH EVIDENCE",
+        "exitCode": 0,
+        "issues": [],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 7,
+          "historicalChecks": 0,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "medium-missing-rationale",
+        "expected": 64,
+        "assessment": "INVALID RECORD",
+        "exitCode": 64,
+        "issues": [
+          "findings[0].nonBlockingReason: nonempty text required"
+        ],
+        "counts": {},
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "medium-documented-rationale",
+        "expected": 0,
+        "assessment": "PASS WITH EVIDENCE",
+        "exitCode": 0,
+        "issues": [],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 7,
+          "historicalChecks": 0,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "blank-nonblocking-reason",
+        "expected": 64,
+        "assessment": "INVALID RECORD",
+        "exitCode": 64,
+        "issues": [
+          "findings[0].nonBlockingReason: nonempty text required"
+        ],
+        "counts": {},
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "rationale-cannot-unblock-high",
+        "expected": 1,
+        "assessment": "FAIL",
+        "exitCode": 1,
+        "issues": [
+          "findings[0]: confirmed blocking finding remains unaccepted and unresolved"
+        ],
+        "counts": {
+          "checks": 7,
+          "currentChecks": 7,
+          "historicalChecks": 0,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      }
+    ],
+    "clean": {
+      "ok": true,
+      "files": 36,
+      "skills": 22,
+      "specialists": 21,
+      "references": 9,
+      "localLinks": 156,
+      "issues": []
+    },
+    "crlf": {
+      "ok": true,
+      "files": 36,
+      "skills": 22,
+      "specialists": 21,
+      "references": 9,
+      "localLinks": 156,
+      "issues": []
+    },
+    "cli": [
+      {
+        "name": "verified-fix-retains-original-history",
+        "exit": 0,
+        "assessment": "PASS WITH EVIDENCE",
+        "exitCode": 0,
+        "issues": [],
+        "counts": {
+          "checks": 8,
+          "currentChecks": 7,
+          "historicalChecks": 1,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "current-required-failure-remains-blocking",
+        "exit": 1,
+        "assessment": "FAIL",
+        "exitCode": 1,
+        "issues": [
+          "checks[7]: required control failed without a linked valid exception"
+        ],
+        "counts": {
+          "checks": 8,
+          "currentChecks": 8,
+          "historicalChecks": 0,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "current-failure-cannot-be-historical",
+        "exit": 64,
+        "assessment": "INVALID RECORD",
+        "exitCode": 64,
+        "issues": [
+          "checks[7].historical: only explicitly superseded, non-required evidence from a different snapshot can be historical"
+        ],
+        "counts": {},
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "history-cannot-verify-fix",
+        "exit": 2,
+        "assessment": "INCOMPLETE",
+        "exitCode": 2,
+        "issues": [
+          "findings[0]: runtime/automated fix verification missing or not current/passed"
+        ],
+        "counts": {
+          "checks": 9,
+          "currentChecks": 7,
+          "historicalChecks": 2,
+          "findings": 1,
+          "acceptedFindings": 0
+        },
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      },
+      {
+        "name": "nonblocking-open-no-rationale",
+        "exit": 64,
+        "assessment": "INVALID RECORD",
+        "exitCode": 64,
+        "issues": [
+          "findings[0].nonBlockingReason: nonempty text required"
+        ],
+        "counts": {},
+        "provisional": true,
+        "limitation": "Supplied records only; artifact truth and reviewer/approval authority require external verification. No deployment is authorized."
+      }
+    ]
+  },
+  "evidenceStatus": "historical-snapshot",
+  "supersededBy": "SOFTWARE-QUALITY-VERIFICATION.json"
+}

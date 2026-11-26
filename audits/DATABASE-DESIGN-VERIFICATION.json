@@ -1,0 +1,2031 @@
+{
+  "schemaVersion": 2,
+  "reportDateAsiaManila": "2026-10-26",
+  "generatedAtUtc": "2026-10-25T16:16:02.974Z",
+  "workspace": "C:\\Users\\Administrator\\Desktop\\prompts\\skills",
+  "scope": "Database skill package continuation and local helper/SQLite verification only.",
+  "assessment": "Local package checks passed; application production readiness not assessed.",
+  "counts": {
+    "ok": true,
+    "files": 37,
+    "skills": 16,
+    "specialists": 15,
+    "references": 14,
+    "localLinks": 188,
+    "backendLinks": 16,
+    "issues": []
+  },
+  "created": [
+    "database-design/references/incident-recovery-runbook.md",
+    "database-design/references/safe-change-runbook.md",
+    "database-design/references/security-verification-playbook.md"
+  ],
+  "modified": [
+    "database-design/README.md",
+    "database-design/SKILL.md",
+    "database-design/references/database-documentation-template.md",
+    "database-design/references/database-release-gate.md",
+    "database-design/references/database-testing-guide.md",
+    "database-design/scripts/check-database-review.mjs",
+    "database-design/scripts/check-database-review.test.mjs",
+    "database-design/scripts/test_sqlite_example.py",
+    "database-design/scripts/validate-package.mjs",
+    "database-design/scripts/validate-package.test.mjs",
+    "database-design/skills/backup-recovery/SKILL.md",
+    "database-design/skills/data-retention-privacy/SKILL.md",
+    "database-design/skills/database-observability/SKILL.md",
+    "database-design/skills/database-security/SKILL.md",
+    "database-design/skills/database-testing/SKILL.md",
+    "database-design/skills/manual-database-review/SKILL.md",
+    "database-design/skills/migrations-versioning/SKILL.md"
+  ],
+  "removed": [],
+  "files": {
+    "database-design/examples/sqlite-integrity.sql": "6ad59ae138092a1f233294abd163ea840e8238aa29a315c18a5af0418348f1f3",
+    "database-design/README.md": "d7280a67d05bf83ce7a15187733a248828d6996eda7c746fe423db80305c112c",
+    "database-design/references/backup-recovery-checklist.md": "bc22c4375759bbad041998745229e33dda77bc5c3031d6d69a8d9b2ee992273f",
+    "database-design/references/data-integrity-checklist.md": "9952f37aca6742c9ab8fbbda0d15d8e8ac19aa3c83f63ab73970d20377d37f83",
+    "database-design/references/database-design-checklist.md": "01c2897ccc1c4b70e4979ef20d2f9cf9117fc4a304937c91935e6a82881768a5",
+    "database-design/references/database-documentation-template.md": "c2e1c2f5d3bcf3ee5179105519be68b41891d44cbafed3d9ad8dd39dbdc8acd1",
+    "database-design/references/database-release-gate.md": "cbd506dba2dd404330e167f37f5f9e60364e97a5a45df8db1660dfd1421165de",
+    "database-design/references/database-security-checklist.md": "4016408335702f34694b2cb712675ad4b007d12f317be2ec00e6792610a9ad28",
+    "database-design/references/database-testing-guide.md": "779ce45011f6bb476348eeb9998b97d71c610583b4080eadb4e28c3b199c1755",
+    "database-design/references/incident-recovery-runbook.md": "49ef9ffc2388630a62bfade48c6211f84cbc7923890c43eeb617e77b1260ca56",
+    "database-design/references/index-performance-checklist.md": "1668c880f1cbe75bae05a9d53fc10887ff35201a9478aa452198870c82432ae7",
+    "database-design/references/migration-safety-checklist.md": "0299f40234caa29bdfe3d8e0526e92f0a9fc547d7d1686ff0876ae30c8d2509f",
+    "database-design/references/safe-change-runbook.md": "2de62fd8a9899537d2cd72061d50c6009c0d74340c54c913976ba064b5cdbbc5",
+    "database-design/references/schema-review-checklist.md": "65ddff005ca830da3f87f9d09717d8bd8663e495954ccc93515771e35015c21b",
+    "database-design/references/security-verification-playbook.md": "30abb679041a647c441f0b94a55cc83f93d73090c795a16df7ef12b9cab9924d",
+    "database-design/references/sql-review-checklist.md": "4e1d7f77876bffc94032e58d360d5d671883e8456b5891a47428aee085b65381",
+    "database-design/scripts/check-database-review.mjs": "8733c349037b891ae0d01033d73c3d0cebcacd0ee856019769bc0a3d401a506c",
+    "database-design/scripts/check-database-review.test.mjs": "84e9204d93a5655d28a91aa03455f0fad42a54f9f3042910a8b1a83b0e86c313",
+    "database-design/scripts/test_sqlite_example.py": "e52bca95d2f6b443e2a3640e780951cc4f478551e03fbd8356fde1c8c24c420c",
+    "database-design/scripts/validate-package.mjs": "10dde4eb999c3c050e12a6e9eb07c7e4e2ed1dbf76438fa8ec634f6708d56185",
+    "database-design/scripts/validate-package.test.mjs": "cb2d3ca84ef7bafe7c59913891d5e1b5d42123c9f0a5be783b78b0e70089501e",
+    "database-design/SKILL.md": "a7fcfe62fa6fbffbbf8403a792e615c99135866c2766d4c73c56b45f31da1d63",
+    "database-design/skills/backup-recovery/SKILL.md": "0881605e2cb73575d6c6c0c03c2747f4dad5b262f75a24d7fc19a6f2161224d3",
+    "database-design/skills/data-integrity/SKILL.md": "29ee97f92f32afdab0ee362a98b0775d1a6fc86e29c0f16276d2cedb8d204a08",
+    "database-design/skills/data-model-documentation/SKILL.md": "18ae9b83093705b93b5b1b7572991e97d1d73166fc601073c3e303d729d41d25",
+    "database-design/skills/data-retention-privacy/SKILL.md": "25d597be278f6b6cfa52ed343c122f8ae8b32fb34e0a901be5489a5691461047",
+    "database-design/skills/database-architecture/SKILL.md": "2435a0552655b5fe56a84401e99eaa8074af5c63e98f81cbd0e18f22214b8dcf",
+    "database-design/skills/database-normalization/SKILL.md": "84858a49cc27c1f8faae6ef439b1a3a172bb34886f7661694012938e37459b0b",
+    "database-design/skills/database-observability/SKILL.md": "db3b18034a2c6a5f01a8566e009adf3c536dc575321c481cf6ee34b922e69a8a",
+    "database-design/skills/database-security/SKILL.md": "fafdc9ae056bdd6f038e93be2de9d41a153113f7d233ab2961d4113e7a4d62df",
+    "database-design/skills/database-testing/SKILL.md": "b116ac58f61e20fee0117c48e7048a5cf34b2b15d008e22a2343c11061c405b1",
+    "database-design/skills/indexing-performance/SKILL.md": "719c911dfab1542346691235ba12d92d7420d3a34d01df7fe867e030c53cd2bc",
+    "database-design/skills/manual-database-review/SKILL.md": "1c2e1ff076065ebb185f85a6905fe9f9151c93f8bb97fed99182443b6263e761",
+    "database-design/skills/migrations-versioning/SKILL.md": "5eb4fdb2e68cc7f4ece771a1afde9a25ad68fc68f3a2ff40acd9d586442c6148",
+    "database-design/skills/schema-design/SKILL.md": "910c993c0e131a5c75569c60a2d5057b44231dbc070f494e6a95915c46011589",
+    "database-design/skills/sql-query-engineering/SKILL.md": "23777821e04e3d5db5f9970ba2c25cf1de0133c0744384b86eaa8a27708ebcb3",
+    "database-design/skills/transactions-concurrency/SKILL.md": "e49e87143bc76412b69aefc70a95b592c43b77ada391b2a07424fd794e6231bd"
+  },
+  "runtimes": {
+    "node": "v26.12.1",
+    "python": "Python 3.12.14",
+    "sqlite": "3.53.1"
+  },
+  "findings": [
+    {
+      "id": "DB-CONT-01",
+      "severity": "medium",
+      "location": "database-design/scripts/check-database-review.mjs",
+      "issue": "A passed automated database record without an executed test count yielded a provisional pass.",
+      "verification": "New negative regression failed before the patch and passed after it; positive safe integer counts are now required.",
+      "status": "fixed and locally verified"
+    },
+    {
+      "id": "DB-CONT-02",
+      "severity": "medium",
+      "location": "database-design/scripts/check-database-review.mjs",
+      "issue": "Executed database checks could omit affected objects, and additional database runtime domains could omit engine/role/schema provenance.",
+      "verification": "New negative regressions failed before the patch and passed after it; positive alternate migration-role evidence remains allowed.",
+      "status": "fixed and locally verified"
+    },
+    {
+      "id": "DB-CONT-03",
+      "severity": "low",
+      "location": "database-design/scripts/validate-package.mjs",
+      "issue": "The validator lacked a required-file inventory, allowing a reduced package to be presented as complete if related links/tree entries were also removed.",
+      "verification": "A regression removes a mandatory specialist and its references/tree entry; validation rejects the missing required file.",
+      "status": "fixed and locally verified"
+    }
+  ],
+  "checks": [
+    {
+      "command": "node database-design/scripts/validate-package.mjs",
+      "exitCode": 0,
+      "result": {
+        "ok": true,
+        "files": 37,
+        "skills": 16,
+        "specialists": 15,
+        "references": 14,
+        "localLinks": 188,
+        "backendLinks": 16,
+        "issues": []
+      }
+    },
+    {
+      "command": "node --test database-design/scripts/check-database-review.test.mjs database-design/scripts/validate-package.test.mjs backend-design/scripts/evaluate-release-gate.test.mjs",
+      "exitCode": 0,
+      "tests": 64,
+      "passed": 64,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "command": "bundled Python database-design/scripts/test_sqlite_example.py",
+      "exitCode": 0,
+      "tests": 18,
+      "passed": 18,
+      "failed": 0,
+      "engine": "SQLite 3.53.1",
+      "target": "literal in-memory synthetic fixtures only"
+    },
+    {
+      "command": "node backend-design/scripts/validate-package.mjs",
+      "exitCode": 0,
+      "observed": "36 files, 22 skills, 21 specialists, 9 references, 156 local links, zero issues"
+    },
+    {
+      "command": "bundled Python quick_validate.py database-design",
+      "exitCode": 1,
+      "status": "unavailable before validation",
+      "observed": "ModuleNotFoundError: No module named 'yaml'",
+      "fallback": "Dedicated strict metadata, required-file, link, handoff and Markdown validator passed; official validator did not run."
+    }
+  ],
+  "companionPreservation": {
+    "checkedFiles": 66,
+    "changed": []
+  },
+  "limitations": [
+    "This is a reusable skill package, not a reviewed or deployed application database. No target engine/ORM/migrations/deployment was supplied.",
+    "No live roles/RLS, tenant pool reuse, competing transactions, production migration, durable backup, PITR, retention execution or representative performance workload was verified.",
+    "Release helpers validate supplied record consistency; trusted review must verify artifact truth, per-object/control coverage, actor identity and approval authority.",
+    "Current changes received local manual review and automated regressions. No separate agent/human review of this continuation was performed; prior independent review applies only to its historical snapshot.",
+    "Official skill-creator validation was unavailable because PyYAML is missing. Host installation and automatic discovery were not tested."
+  ],
+  "historicalEvidenceNote": "The prior record is retained below for traceability. Its hashes, test counts and independent review do not validate the changed current snapshot.",
+  "priorVerification": {
+    "schemaVersion": 1,
+    "reportDateAsiaManila": "2026-10-26",
+    "generatedAtUtc": "2026-10-25T16:06:45.685Z",
+    "workspace": "C:\\Users\\Administrator\\Desktop\\prompts\\skills",
+    "scope": "Skill package, supplied synthetic review records, and illustrative in-memory SQLite fixture. No real application or production database tested.",
+    "counts": {
+      "ok": true,
+      "files": 34,
+      "skills": 16,
+      "specialists": 15,
+      "references": 11,
+      "localLinks": 157,
+      "backendLinks": 16,
+      "issues": []
+    },
+    "files": {
+      "database-design/README.md": "d96135c6b99fbaa16fb6a89da75c0ba928a7a8afe7ffbb7711a78c222ddef0a9",
+      "database-design/SKILL.md": "fd79cce29226efebcf90946ecc6c525f0f71e1c0c1cee3559aa859bc658f9b35",
+      "database-design/examples/sqlite-integrity.sql": "6ad59ae138092a1f233294abd163ea840e8238aa29a315c18a5af0418348f1f3",
+      "database-design/references/backup-recovery-checklist.md": "bc22c4375759bbad041998745229e33dda77bc5c3031d6d69a8d9b2ee992273f",
+      "database-design/references/data-integrity-checklist.md": "9952f37aca6742c9ab8fbbda0d15d8e8ac19aa3c83f63ab73970d20377d37f83",
+      "database-design/references/database-design-checklist.md": "01c2897ccc1c4b70e4979ef20d2f9cf9117fc4a304937c91935e6a82881768a5",
+      "database-design/references/database-documentation-template.md": "a3ca70d089b72ac0ea559cbadef1310a61181edf745e71eb64f5d70adb94748a",
+      "database-design/references/database-release-gate.md": "c1268929941208053840aed7740b3478d9a1587aa4aad9e1ca689ec84a53a95a",
+      "database-design/references/database-security-checklist.md": "4016408335702f34694b2cb712675ad4b007d12f317be2ec00e6792610a9ad28",
+      "database-design/references/database-testing-guide.md": "a3391e9d903a1f91a8faeede48947ebc1787ea364ee137ee6e34e58eaa3b36c5",
+      "database-design/references/index-performance-checklist.md": "1668c880f1cbe75bae05a9d53fc10887ff35201a9478aa452198870c82432ae7",
+      "database-design/references/migration-safety-checklist.md": "0299f40234caa29bdfe3d8e0526e92f0a9fc547d7d1686ff0876ae30c8d2509f",
+      "database-design/references/schema-review-checklist.md": "65ddff005ca830da3f87f9d09717d8bd8663e495954ccc93515771e35015c21b",
+      "database-design/references/sql-review-checklist.md": "4e1d7f77876bffc94032e58d360d5d671883e8456b5891a47428aee085b65381",
+      "database-design/scripts/check-database-review.mjs": "4bf08a8fa131663575ce30bfd15a4063df0afd6a3cabdce1a053f86d035b0928",
+      "database-design/scripts/check-database-review.test.mjs": "36ccc3474ed300ae8f997fb56a5f4515f08b5482992b7f64eaff336032a7b933",
+      "database-design/scripts/test_sqlite_example.py": "9ef30ff05edc13fd2c2f952a28e95e2ac2c9cc93152c39c77900d7cd51617a76",
+      "database-design/scripts/validate-package.mjs": "aeb941b0dd05f6696f926cffa7c3874363c9fe6a518e78ced2f83eda3baeacb9",
+      "database-design/scripts/validate-package.test.mjs": "3a15d9a3afe2bfec364ce96d70134d8e339b6c660c5c03c501e826bbdfe97bed",
+      "database-design/skills/backup-recovery/SKILL.md": "1fbe51622cadc26eaefd59d6da07cc58d415c8061222afcef95d6256ae912dae",
+      "database-design/skills/data-integrity/SKILL.md": "29ee97f92f32afdab0ee362a98b0775d1a6fc86e29c0f16276d2cedb8d204a08",
+      "database-design/skills/data-model-documentation/SKILL.md": "18ae9b83093705b93b5b1b7572991e97d1d73166fc601073c3e303d729d41d25",
+      "database-design/skills/data-retention-privacy/SKILL.md": "4d9f5e65642bb3a3dead7fd96d688ae5ab490dd7f8c3d859fe91f623dd19d078",
+      "database-design/skills/database-architecture/SKILL.md": "2435a0552655b5fe56a84401e99eaa8074af5c63e98f81cbd0e18f22214b8dcf",
+      "database-design/skills/database-normalization/SKILL.md": "84858a49cc27c1f8faae6ef439b1a3a172bb34886f7661694012938e37459b0b",
+      "database-design/skills/database-observability/SKILL.md": "ec15361ca804f36a61b8c6bca7771620977549eaf7384ae89ece8de09fc88b27",
+      "database-design/skills/database-security/SKILL.md": "206efc89eec2d33ee8df64b42fb0fbee2f3ecdcf29790d615195ea15a35c6846",
+      "database-design/skills/database-testing/SKILL.md": "324281f640d70b141bef7b339d1663f0b5df3df3eae56c28330cc88f416c2c07",
+      "database-design/skills/indexing-performance/SKILL.md": "719c911dfab1542346691235ba12d92d7420d3a34d01df7fe867e030c53cd2bc",
+      "database-design/skills/manual-database-review/SKILL.md": "5f9be485324942a6d7ebcff32d2f577b583a3fa9bcebd1d69ddef8a24562d759",
+      "database-design/skills/migrations-versioning/SKILL.md": "302c18069f1244341403fb4a44bcf46953f9af44ce6768d2d72fe5be33205222",
+      "database-design/skills/schema-design/SKILL.md": "910c993c0e131a5c75569c60a2d5057b44231dbc070f494e6a95915c46011589",
+      "database-design/skills/sql-query-engineering/SKILL.md": "23777821e04e3d5db5f9970ba2c25cf1de0133c0744384b86eaa8a27708ebcb3",
+      "database-design/skills/transactions-concurrency/SKILL.md": "e49e87143bc76412b69aefc70a95b592c43b77ada391b2a07424fd794e6231bd"
+    },
+    "runtimes": {
+      "node": "v26.12.1",
+      "python": "Python 3.12.14",
+      "sqlite": "3.53.1"
+    },
+    "checks": [
+      {
+        "label": "Database package structure",
+        "executable": "C:\\Program Files\\nodejs\\node.exe",
+        "args": [
+          "database-design/scripts/validate-package.mjs"
+        ],
+        "exitCode": 0,
+        "stdout": "{\n  \"ok\": true,\n  \"files\": 34,\n  \"skills\": 16,\n  \"specialists\": 15,\n  \"references\": 11,\n  \"localLinks\": 157,\n  \"backendLinks\": 16,\n  \"issues\": []\n}\n",
+        "stderr": ""
+      },
+      {
+        "label": "Database helpers and validator tests",
+        "executable": "C:\\Program Files\\nodejs\\node.exe",
+        "args": [
+          "--test",
+          "database-design/scripts/check-database-review.test.mjs",
+          "database-design/scripts/validate-package.test.mjs"
+        ],
+        "exitCode": 0,
+        "stdout": "✔ complete supplied database/backend records yield a provisional structural pass (2.9332ms)\n✔ missing db-manual-review cannot pass (0.63ms)\n✔ missing db-schema-integrity cannot pass (1.187ms)\n✔ missing db-security-permissions cannot pass (0.336ms)\n✔ missing db-query-review cannot pass (0.3071ms)\n✔ missing db-concurrency cannot pass (0.2157ms)\n✔ missing db-migration-recovery cannot pass (0.2114ms)\n✔ missing db-performance cannot pass (0.1977ms)\n✔ missing db-runtime cannot pass (0.2202ms)\n✔ missing db-automated cannot pass (0.2643ms)\n✔ missing backend review is not replaced by database evidence (0.3332ms)\n✔ unknown engine, missing schema/tooling and uncovered database objects are incomplete (0.9133ms)\n✔ substitute engine/version/principal/schema cannot masquerade as runtime evidence (0.8459ms)\n✔ mandatory database evidence cannot become optional, historical or wrong-method coverage (0.7584ms)\n✔ required manual/security/runtime/automated rows cannot be excluded (0.8208ms)\n✔ a genuinely reviewed non-impact row can be not applicable with rationale (0.4851ms)\n✔ blocked or zero-discovery database verification cannot pass (0.4164ms)\n✔ known unaccepted blocker keeps FAIL precedence despite missing metadata (0.4058ms)\n✔ accepted executed control failure remains conditional and cannot waive missing review (1.1245ms)\n✔ completed security inspection and an accepted failed source-level control remain distinct (0.5124ms)\n✔ independently verified fix can retain original historical database failure (0.5388ms)\n✔ malformed record and asserted low risk do not produce a database release pass (0.28ms)\n✔ CLI preserves every final status exit, rejects malformed JSON, and reports missing companion (1189.2814ms)\n✔ actual package validates with all specialists, references and backend links (109.7116ms)\n✔ Windows CRLF retains valid metadata and exact README tree (1327.5235ms)\n✔ missing companion is an explicit integration failure (575.5394ms)\n✔ broken/case-mismatched references and paths outside allowed packages fail (409.9224ms)\n✔ corrupt metadata, removed security handoff and stale tree are detected (713.1955ms)\nℹ tests 28\nℹ suites 0\nℹ pass 28\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 3229.4608\n",
+        "stderr": ""
+      },
+      {
+        "label": "Illustrative SQLite integration tests",
+        "executable": "C:/Users/Administrator/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+        "args": [
+          "database-design/scripts/test_sqlite_example.py"
+        ],
+        "exitCode": 0,
+        "stdout": "Illustrative in-memory tests only; SQLite 3.53.1\r\n",
+        "stderr": "test_bound_sql_looking_value_remains_literal (__main__.IntegrityExampleTests.test_bound_sql_looking_value_remains_literal) ... ok\r\ntest_catalog_and_foreign_key_checks_match_fixture (__main__.IntegrityExampleTests.test_catalog_and_foreign_key_checks_match_fixture) ... ok\r\ntest_duplicate_account_identity_is_rejected (__main__.IntegrityExampleTests.test_duplicate_account_identity_is_rejected) ... ok\r\ntest_duplicate_operation_does_not_repeat_the_effect (__main__.IntegrityExampleTests.test_duplicate_operation_does_not_repeat_the_effect) ... ok\r\ntest_foreign_keys_are_enabled_per_connection (__main__.IntegrityExampleTests.test_foreign_keys_are_enabled_per_connection) ... ok\r\ntest_insufficient_credit_rolls_back_operation_record (__main__.IntegrityExampleTests.test_insufficient_credit_rolls_back_operation_record) ... ok\r\ntest_negative_credit_is_rejected (__main__.IntegrityExampleTests.test_negative_credit_is_rejected) ... ok\r\ntest_orphan_account_is_rejected (__main__.IntegrityExampleTests.test_orphan_account_is_rejected) ... ok\r\ntest_parent_delete_is_restricted (__main__.IntegrityExampleTests.test_parent_delete_is_restricted) ... ok\r\ntest_partial_failure_rolls_back_both_writes (__main__.IntegrityExampleTests.test_partial_failure_rolls_back_both_writes) ... ok\r\ntest_positive_distinct_transfer_rules (__main__.IntegrityExampleTests.test_positive_distinct_transfer_rules) ... ok\r\ntest_required_key_is_not_nullable (__main__.IntegrityExampleTests.test_required_key_is_not_nullable) ... ok\r\ntest_strict_integer_storage_rejects_uncoercible_text (__main__.IntegrityExampleTests.test_strict_integer_storage_rejects_uncoercible_text) ... ok\r\ntest_tenant_consistent_reference_rejects_foreign_account (__main__.IntegrityExampleTests.test_tenant_consistent_reference_rejects_foreign_account) ... ok\r\ntest_transfer_changes_both_accounts_and_one_record (__main__.IntegrityExampleTests.test_transfer_changes_both_accounts_and_one_record) ... ok\r\ntest_unfiltered_read_is_not_tenant_authorization (__main__.IntegrityExampleTests.test_unfiltered_read_is_not_tenant_authorization) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 16 tests in 0.006s\r\n\r\nOK\r\n"
+      },
+      {
+        "label": "Backend companion structure",
+        "executable": "C:\\Program Files\\nodejs\\node.exe",
+        "args": [
+          "backend-design/scripts/validate-package.mjs"
+        ],
+        "exitCode": 0,
+        "stdout": "{\n  \"ok\": true,\n  \"files\": 36,\n  \"skills\": 22,\n  \"specialists\": 21,\n  \"references\": 9,\n  \"localLinks\": 156,\n  \"issues\": []\n}\n",
+        "stderr": ""
+      },
+      {
+        "label": "Backend evaluator and validator regression tests",
+        "executable": "C:\\Program Files\\nodejs\\node.exe",
+        "args": [
+          "--test",
+          "backend-design/scripts/evaluate-release-gate.test.mjs",
+          "backend-design/scripts/validate-package.test.mjs"
+        ],
+        "exitCode": 0,
+        "stdout": "✔ complete synthetic evidence yields a provisional pass only (2.2495ms)\n✔ missing mandatory manual-review cannot pass (0.3231ms)\n✔ missing mandatory authorization-data cannot pass (0.2146ms)\n✔ missing mandatory input-output-database cannot pass (0.1655ms)\n✔ missing mandatory rate-resources cannot pass (1.0006ms)\n✔ missing mandatory secrets-configuration cannot pass (0.1315ms)\n✔ missing mandatory manual-runtime cannot pass (0.1212ms)\n✔ missing mandatory automated-security cannot pass (0.1395ms)\n✔ source-only and scan-only records cannot pass high risk (0.3206ms)\n✔ blocked runtime remains incomplete (0.4689ms)\n✔ not-tested required automation remains incomplete (0.2596ms)\n✔ unknown result, severity, duplicate and unresolved IDs never pass (0.5411ms)\n✔ mandatory checks cannot be relabeled optional (0.1439ms)\n✔ stale snapshots and uncovered manual file scope are incomplete (0.1873ms)\n✔ critical/high findings block even when blocksRelease is false (0.2347ms)\n✔ an explicit blocking lower-severity finding and ineffective required control fail (0.2931ms)\n✔ demonstrated blocker takes precedence over missing unrelated evidence (0.139ms)\n✔ unverified patch is not a resolution (0.1171ms)\n✔ unresolved suspected concern is incomplete rather than dismissed (0.1477ms)\n✔ a documented nonblocking low finding does not imply universal perfection (0.159ms)\n✔ fixed high-risk finding needs current executed verification and a separate actual actor (0.3746ms)\n✔ original pre-fix failure is retained as history without overriding current independent verification (0.9073ms)\n✔ a current failure cannot be hidden by a historical flag or supply missing domain coverage (0.2391ms)\n✔ valid scoped acceptance stays conditional and nonzero (0.9127ms)\n✔ acceptance cannot waive mandatory missing review or a different failure (0.3363ms)\n✔ expired, wrong-revision and machine-approved exceptions cannot authorize a pass (0.6215ms)\n✔ calendar-invalid expiry and unrelated finding evidence cannot cover failure (0.275ms)\n✔ not-applicable requires a reviewer/rationale and cannot replace manual review or automation (0.3677ms)\n✔ unauthorized environment and zero discovered tests cannot pass (0.1719ms)\n✔ invalid input shapes fail safely without echoing sensitive values (0.2926ms)\n✔ bounded JSON reader and CLI return non-success for malformed/oversized input (146.9583ms)\n✔ actual package passes its structural checks (43.2436ms)\n✔ broken and case-mismatched local references are detected (148.2935ms)\n✔ Windows CRLF line endings preserve metadata, links and README tree validity (198.1316ms)\n✔ metadata corruption and stale README file tree are detected (126.7297ms)\n✔ unclosed fences and removed high-risk review handoffs are detected (627.5841ms)\nℹ tests 36\nℹ suites 0\nℹ pass 36\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1252.91\n",
+        "stderr": ""
+      }
+    ],
+    "officialValidator": {
+      "status": "BLOCKED BEFORE VALIDATION",
+      "reason": "PyYAML is unavailable; ModuleNotFoundError for yaml. No dependencies installed.",
+      "label": "Official skill-creator validator",
+      "executable": "C:/Users/Administrator/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+      "args": [
+        "-X",
+        "utf8",
+        "C:/Users/Administrator/.codex/skills/.system/skill-creator/scripts/quick_validate.py",
+        "C:\\Users\\Administrator\\Desktop\\prompts\\skills\\database-design"
+      ],
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\r\n  File \"C:\\Users\\Administrator\\.codex\\skills\\.system\\skill-creator\\scripts\\quick_validate.py\", line 10, in <module>\r\n    import yaml\r\nModuleNotFoundError: No module named 'yaml'\r\n"
+    },
+    "companionPreservation": {
+      "checkedFiles": 66,
+      "changed": [],
+      "baseline": {
+        "backend-design/README.md": "5e709fbea0bba5af7978405bc6a30f256f80b72f7e7534959f25e8f31c9a779f",
+        "backend-design/references/authorization-matrix.md": "5414de8355f77bcac99d8f608d1a5e342280a60b0ced916673aba197af6ff3b9",
+        "backend-design/references/data-integrity-patterns.md": "8fa73d7f3cd47845d25911c3ffe82207c0da62e7d07879fb5931aeafe5a0ed0b",
+        "backend-design/references/integration-upload-boundaries.md": "3bc11e2f77ed7a6c4183b6755897c9f98e945fdab4828eb11b1f8dee1c73eec9",
+        "backend-design/references/manual-security-review-checklist.md": "2938d55fd4dd45cc7cbd60b4c64ee2484d2cb30a111254d147f01d50ebbc02b4",
+        "backend-design/references/operations-recovery.md": "f40b2416953a4cdd13830c52f06759e8417d180cdb19c66716a7fc36afb91b1c",
+        "backend-design/references/primary-sources.md": "ff812268bb5a4af6f804132211505b569607ae3481575c9d9489fb5b3ee0c0ea",
+        "backend-design/references/rate-limit-verification.md": "799654820e69cc7c0a7c694355a7deecb5f641b86075827a95cffcd9e229bb02",
+        "backend-design/references/security-release-gate.md": "d7625d6d2d3318e83bab4806aff183917f9e58a1a9806d5d4c4d2117a62bdb36",
+        "backend-design/references/security-testing-playbook.md": "55196f8508f73f7710b98fc636141ee9fd87befe6a68589951af87df60212343",
+        "backend-design/scripts/evaluate-release-gate.mjs": "e7b7da45c8b6cbb0c5dad3828cdbcce85b73c2fec1cf2b01c91645172084f224",
+        "backend-design/scripts/evaluate-release-gate.test.mjs": "a347c25fef793dea4c911d34e83ade74678a980de03b18c3a597407b258309c6",
+        "backend-design/scripts/validate-package.mjs": "d71f4878cb47d544238132b5eec8c07172a5e8d902e6802ea0860a1d4863d94e",
+        "backend-design/scripts/validate-package.test.mjs": "c461021def2ebc0d35ea96752c6fd30385e32e9bf1de55ef33c456cbf5eaae04",
+        "backend-design/SKILL.md": "3a33467af1a7f76cf014f1dc3550a5fc9037ee0e7d6786c82818deb39d59220a",
+        "backend-design/skills/api-design/SKILL.md": "260db4c529a33e6359752e3ada1042f4f5e3377018cd3c0a262ce0450896dd43",
+        "backend-design/skills/api-rate-limiting/SKILL.md": "78b722144de8b9259d295eeb3036b0ef813534f1330be400de00ac595e317c43",
+        "backend-design/skills/authentication-authorization/SKILL.md": "87f960fd6b3e83be95bd2aa33f4122585f21356ab95d06f0edb07569b67191d7",
+        "backend-design/skills/backend-anti-slop-qa/SKILL.md": "4f6543658387c11312286ad56922464b56bd7a9f9469297b85045dd02426ffa7",
+        "backend-design/skills/backend-deployment-operations/SKILL.md": "e50820685672bdc8f8a561db0814b5dab352d4ebd2699d480fe52b8a03fc8d42",
+        "backend-design/skills/backend-integrations/SKILL.md": "a90e4be44fad6bf2b6eb01d7fbe117ad7da0d315202c7ddcc610ceb9fcd4e29b",
+        "backend-design/skills/backend-performance/SKILL.md": "ff96496a62552dba1f9a22350f6268a63a28fb88063c62e886289d70dcfd7f55",
+        "backend-design/skills/backend-security-testing/SKILL.md": "e2fe65b38dc52aa020e2c49361815f6f4e86b5d97c75ee6bd2e2b0ea66a74c03",
+        "backend-design/skills/backend-testing/SKILL.md": "49e148f24df64462f698412db89a5eaf4ff2624dbf90081ab13430a25ba44e0e",
+        "backend-design/skills/backup-recovery-data-retention/SKILL.md": "0f0d3e6b5935037f3ddc8b3d3094bd5d70ff63e848ddd09097a3682d258a7178",
+        "backend-design/skills/business-logic-validation/SKILL.md": "53f5a3bcd25d22dd282ee5e3c803aebda81d0e4e7d91bd0836a5b5f5f8f71719",
+        "backend-design/skills/caching-background-jobs/SKILL.md": "ed23ba8abe6b2dccfee1dba3fed3d2aabd4f08ea1a1ad14d940bd474d0dc208f",
+        "backend-design/skills/database-engineering/SKILL.md": "db95f3f1f7cfac760e5342d945a08f491c345c3dee6ae4690d63220994752b9a",
+        "backend-design/skills/error-handling-logging/SKILL.md": "71df7b498d2cb9a9d0a6e70802cf8c3e9281f0f6883b5adbea7a4b7c566a7fe4",
+        "backend-design/skills/file-upload-security/SKILL.md": "4726c189cc2700ef7c99394a236952a811edee6e3b24d923718c8e07eec88710",
+        "backend-design/skills/input-validation-output-encoding/SKILL.md": "5563e158c2fad72dea4322d507b27b3c0bc93dc868d17eb21623fa54aa6c6bc1",
+        "backend-design/skills/manual-security-review/SKILL.md": "1ac9fffe759aa881df85b88356f6cca5408dc66dd924a37e8aab9783313979c8",
+        "backend-design/skills/secrets-configuration/SKILL.md": "778eaa19622162b906f4bf5b714b96da34297b9f6ecdec7e354ab838d8edef43",
+        "backend-design/skills/security-governance/SKILL.md": "66ade296d733e1755dd7d84f09546bfe5e974be7fc143400bd4ae4ed809305d7",
+        "backend-design/skills/security-release-gate/SKILL.md": "ba6a54e82a5c2f55a158fffd8f093f87b5ce9425bafccaa851db6805b1d013ed",
+        "backend-design/skills/threat-modeling/SKILL.md": "0986fe5873caa6a94dc58268b317d4e73d99e483c849c5501b6c85fad493abcf",
+        "frontend-design/README.md": "40b35f1ccbf64818ac34e4d3f25847c829cb49816e3f0f495f0c30a7465fd79d",
+        "frontend-design/references/color-system.md": "bfb0a4ac8670403b1985ef92f5a8fb49a354b1c65f8719494d8ddb60032582d1",
+        "frontend-design/references/component-patterns.md": "13616e102d5ce173aafd9c301131119cfe2be559638bc5653b1eb5d965d8744f",
+        "frontend-design/references/frontend-security-checklist.md": "4a8697709355a7163c1dec6d04236498ea1fd7ccf3ec5ed4fc32ae8f315c3450",
+        "frontend-design/references/frontend-testing-guide.md": "a63defb5ba4db1fe323a730e2f815fb1863d0d9a84be7e42f32270219b133269",
+        "frontend-design/references/frontend-validation-guide.md": "4aec7763ae17acd36f86467a8bd2f431c7910e2e78c6537cb656e859bd0d5f4a",
+        "frontend-design/references/interaction-patterns.md": "4277ec159bcf3ce9f499ec3e7781c4dcb133bec7ef0e07899018f05afa56f18e",
+        "frontend-design/references/performance-checklist.md": "d7f59009a878ee19449b563402cf12ec6d7bcfd4e22ff243ebf152cc05d67270",
+        "frontend-design/references/project-structure-guide.md": "59e02c16bf8d7a83cd4a0e851380da52c414d8ce76d73419ca31c652ae0adcd2",
+        "frontend-design/references/quality-checklist.md": "5ecf4ab43325b90dee48f056c60d0fb52f0855bb1f2cff5be9757b2fe5c4720c",
+        "frontend-design/references/seo-checklist.md": "9d569ed4a53098f5475c5f118cdfbbbc911b4f498496fb42505f5ab3a0f7868a",
+        "frontend-design/references/typography-guide.md": "f8e43f576ba1cfa0379242efe258d7e173842e9064e1b41443062a4815881868",
+        "frontend-design/SKILL.md": "bacd4c666ee468ac3a60b9f94fdc487a369498b5a18595d375da3692dc991ea3",
+        "frontend-design/skills/anti-ai-slop-qa/SKILL.md": "537f415be0682d6c055a83483b7ee11fb16d7bb81b1b5a1f4930c14bdc2fc8fd",
+        "frontend-design/skills/api-data-integration/SKILL.md": "4e99f5814524457d0d67865cb155f6fb03d1f9a11df51f8a867e6e7eb9903c78",
+        "frontend-design/skills/business-websites/SKILL.md": "9bc4e337b93c5c08dce56c8b23c4b8bc7ef6c1c05ed423dd99a9cb3d76aabbe0",
+        "frontend-design/skills/component-architecture/SKILL.md": "1b74daee17052be33f8e3d6ae66553f897ec36d35f58948fb3c2999a1363c450",
+        "frontend-design/skills/design-art-direction/SKILL.md": "7c793a09b475ebcd4a105b16362fddf5355f3abe4491d1edb315c2a0d9ffdf20",
+        "frontend-design/skills/design-systems/SKILL.md": "8eab3224fd6fb2b0418c38a412f6b22961d18b0b214193936511d02767e0a250",
+        "frontend-design/skills/frontend-engineering/SKILL.md": "dceab64fe85679dd8de1afaf0f5a9cea8236fb9faa62d4e13135280d864623ce",
+        "frontend-design/skills/frontend-performance/SKILL.md": "ea6a8c74f91ff078eeb7ef683981b9c3ce3cea6ce9e29bd260e1d9a4286a6111",
+        "frontend-design/skills/frontend-security/SKILL.md": "ae1a3939139e519964711b3b86f9d939cc0f622aff2b88ad00615850f4b65c2b",
+        "frontend-design/skills/frontend-testing/SKILL.md": "de6da77fe6961bc88ad759d6394f83795dfe7177863928875134d51efc6dc2c6",
+        "frontend-design/skills/frontend-validation/SKILL.md": "7f35d97839077b5f8214ad6911d1d2b929968cf2e29535ccdbcf6e4ecd3a3ca3",
+        "frontend-design/skills/interaction-ux/SKILL.md": "ee8fde9471fc349ae58ce89457d0ab09536e694c9c7ffcbd35d714f3524696c8",
+        "frontend-design/skills/landing-pages/SKILL.md": "f8b506fa9462e7427e91810957e729d94ad2cec8933937a75e9423ac670dc9ec",
+        "frontend-design/skills/portfolio-design/SKILL.md": "1e805b7212f63a05cedfa303c036c24d0a9ee95fc8861d7925015afee06db94e",
+        "frontend-design/skills/project-structure/SKILL.md": "64eda750d385117d7b4082ec3e357c9f2b5465b7c77f2d4125891559c2e263ed",
+        "frontend-design/skills/responsive-accessibility/SKILL.md": "66b9a42307ab703218f0ec4bb476019ca73547e28c1b1e11e6e6d301ece0f6cc",
+        "frontend-design/skills/seo-metadata/SKILL.md": "17b5099338a9e5df7601fc98dbe71026d58641097b375edcf0aa43178c3ba9d8"
+      }
+    },
+    "independentReview": {
+      "type": "Independent AI implementation and synthetic behavioral review; not human approval or penetration testing.",
+      "initial": {
+        "dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\independent-database-review-w0qAhv",
+        "node": "v26.12.1",
+        "hashes": [
+          {
+            "file": "database-design\\examples\\sqlite-integrity.sql",
+            "package": "database-design",
+            "relative": "examples/sqlite-integrity.sql",
+            "sha256": "6ad59ae138092a1f233294abd163ea840e8238aa29a315c18a5af0418348f1f3"
+          },
+          {
+            "file": "database-design\\README.md",
+            "package": "database-design",
+            "relative": "README.md",
+            "sha256": "d96135c6b99fbaa16fb6a89da75c0ba928a7a8afe7ffbb7711a78c222ddef0a9"
+          },
+          {
+            "file": "database-design\\references\\backup-recovery-checklist.md",
+            "package": "database-design",
+            "relative": "references/backup-recovery-checklist.md",
+            "sha256": "a832601799b5dbccc380d5b36f7745d3b7449f90789d6391cb45ec09490b52c8"
+          },
+          {
+            "file": "database-design\\references\\data-integrity-checklist.md",
+            "package": "database-design",
+            "relative": "references/data-integrity-checklist.md",
+            "sha256": "9952f37aca6742c9ab8fbbda0d15d8e8ac19aa3c83f63ab73970d20377d37f83"
+          },
+          {
+            "file": "database-design\\references\\database-design-checklist.md",
+            "package": "database-design",
+            "relative": "references/database-design-checklist.md",
+            "sha256": "01c2897ccc1c4b70e4979ef20d2f9cf9117fc4a304937c91935e6a82881768a5"
+          },
+          {
+            "file": "database-design\\references\\database-documentation-template.md",
+            "package": "database-design",
+            "relative": "references/database-documentation-template.md",
+            "sha256": "a3ca70d089b72ac0ea559cbadef1310a61181edf745e71eb64f5d70adb94748a"
+          },
+          {
+            "file": "database-design\\references\\database-release-gate.md",
+            "package": "database-design",
+            "relative": "references/database-release-gate.md",
+            "sha256": "17d99256da4bf5a4f250b801520f05052771a7ad1b4d8f40cc6ff958fa3505e5"
+          },
+          {
+            "file": "database-design\\references\\database-security-checklist.md",
+            "package": "database-design",
+            "relative": "references/database-security-checklist.md",
+            "sha256": "4016408335702f34694b2cb712675ad4b007d12f317be2ec00e6792610a9ad28"
+          },
+          {
+            "file": "database-design\\references\\database-testing-guide.md",
+            "package": "database-design",
+            "relative": "references/database-testing-guide.md",
+            "sha256": "a3391e9d903a1f91a8faeede48947ebc1787ea364ee137ee6e34e58eaa3b36c5"
+          },
+          {
+            "file": "database-design\\references\\index-performance-checklist.md",
+            "package": "database-design",
+            "relative": "references/index-performance-checklist.md",
+            "sha256": "1668c880f1cbe75bae05a9d53fc10887ff35201a9478aa452198870c82432ae7"
+          },
+          {
+            "file": "database-design\\references\\migration-safety-checklist.md",
+            "package": "database-design",
+            "relative": "references/migration-safety-checklist.md",
+            "sha256": "0299f40234caa29bdfe3d8e0526e92f0a9fc547d7d1686ff0876ae30c8d2509f"
+          },
+          {
+            "file": "database-design\\references\\schema-review-checklist.md",
+            "package": "database-design",
+            "relative": "references/schema-review-checklist.md",
+            "sha256": "65ddff005ca830da3f87f9d09717d8bd8663e495954ccc93515771e35015c21b"
+          },
+          {
+            "file": "database-design\\references\\sql-review-checklist.md",
+            "package": "database-design",
+            "relative": "references/sql-review-checklist.md",
+            "sha256": "4e1d7f77876bffc94032e58d360d5d671883e8456b5891a47428aee085b65381"
+          },
+          {
+            "file": "database-design\\scripts\\check-database-review.mjs",
+            "package": "database-design",
+            "relative": "scripts/check-database-review.mjs",
+            "sha256": "4bf08a8fa131663575ce30bfd15a4063df0afd6a3cabdce1a053f86d035b0928"
+          },
+          {
+            "file": "database-design\\scripts\\check-database-review.test.mjs",
+            "package": "database-design",
+            "relative": "scripts/check-database-review.test.mjs",
+            "sha256": "b53b8ea1534dd08cb37008fdf74c165604b66477521082eb9c29a31be453d794"
+          },
+          {
+            "file": "database-design\\scripts\\test_sqlite_example.py",
+            "package": "database-design",
+            "relative": "scripts/test_sqlite_example.py",
+            "sha256": "9ef30ff05edc13fd2c2f952a28e95e2ac2c9cc93152c39c77900d7cd51617a76"
+          },
+          {
+            "file": "database-design\\scripts\\validate-package.mjs",
+            "package": "database-design",
+            "relative": "scripts/validate-package.mjs",
+            "sha256": "aeb941b0dd05f6696f926cffa7c3874363c9fe6a518e78ced2f83eda3baeacb9"
+          },
+          {
+            "file": "database-design\\scripts\\validate-package.test.mjs",
+            "package": "database-design",
+            "relative": "scripts/validate-package.test.mjs",
+            "sha256": "3a15d9a3afe2bfec364ce96d70134d8e339b6c660c5c03c501e826bbdfe97bed"
+          },
+          {
+            "file": "database-design\\SKILL.md",
+            "package": "database-design",
+            "relative": "SKILL.md",
+            "sha256": "fd79cce29226efebcf90946ecc6c525f0f71e1c0c1cee3559aa859bc658f9b35"
+          },
+          {
+            "file": "database-design\\skills\\backup-recovery\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/backup-recovery/SKILL.md",
+            "sha256": "59706ace8b649618e8008144aa82295cc68772538ce27ded0d9845a7afab86b2"
+          },
+          {
+            "file": "database-design\\skills\\data-integrity\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/data-integrity/SKILL.md",
+            "sha256": "29ee97f92f32afdab0ee362a98b0775d1a6fc86e29c0f16276d2cedb8d204a08"
+          },
+          {
+            "file": "database-design\\skills\\data-model-documentation\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/data-model-documentation/SKILL.md",
+            "sha256": "18ae9b83093705b93b5b1b7572991e97d1d73166fc601073c3e303d729d41d25"
+          },
+          {
+            "file": "database-design\\skills\\data-retention-privacy\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/data-retention-privacy/SKILL.md",
+            "sha256": "4d9f5e65642bb3a3dead7fd96d688ae5ab490dd7f8c3d859fe91f623dd19d078"
+          },
+          {
+            "file": "database-design\\skills\\database-architecture\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/database-architecture/SKILL.md",
+            "sha256": "2435a0552655b5fe56a84401e99eaa8074af5c63e98f81cbd0e18f22214b8dcf"
+          },
+          {
+            "file": "database-design\\skills\\database-normalization\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/database-normalization/SKILL.md",
+            "sha256": "84858a49cc27c1f8faae6ef439b1a3a172bb34886f7661694012938e37459b0b"
+          },
+          {
+            "file": "database-design\\skills\\database-observability\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/database-observability/SKILL.md",
+            "sha256": "ec15361ca804f36a61b8c6bca7771620977549eaf7384ae89ece8de09fc88b27"
+          },
+          {
+            "file": "database-design\\skills\\database-security\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/database-security/SKILL.md",
+            "sha256": "206efc89eec2d33ee8df64b42fb0fbee2f3ecdcf29790d615195ea15a35c6846"
+          },
+          {
+            "file": "database-design\\skills\\database-testing\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/database-testing/SKILL.md",
+            "sha256": "324281f640d70b141bef7b339d1663f0b5df3df3eae56c28330cc88f416c2c07"
+          },
+          {
+            "file": "database-design\\skills\\indexing-performance\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/indexing-performance/SKILL.md",
+            "sha256": "719c911dfab1542346691235ba12d92d7420d3a34d01df7fe867e030c53cd2bc"
+          },
+          {
+            "file": "database-design\\skills\\manual-database-review\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/manual-database-review/SKILL.md",
+            "sha256": "5f9be485324942a6d7ebcff32d2f577b583a3fa9bcebd1d69ddef8a24562d759"
+          },
+          {
+            "file": "database-design\\skills\\migrations-versioning\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/migrations-versioning/SKILL.md",
+            "sha256": "302c18069f1244341403fb4a44bcf46953f9af44ce6768d2d72fe5be33205222"
+          },
+          {
+            "file": "database-design\\skills\\schema-design\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/schema-design/SKILL.md",
+            "sha256": "910c993c0e131a5c75569c60a2d5057b44231dbc070f494e6a95915c46011589"
+          },
+          {
+            "file": "database-design\\skills\\sql-query-engineering\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/sql-query-engineering/SKILL.md",
+            "sha256": "23777821e04e3d5db5f9970ba2c25cf1de0133c0744384b86eaa8a27708ebcb3"
+          },
+          {
+            "file": "database-design\\skills\\transactions-concurrency\\SKILL.md",
+            "package": "database-design",
+            "relative": "skills/transactions-concurrency/SKILL.md",
+            "sha256": "e49e87143bc76412b69aefc70a95b592c43b77ada391b2a07424fd794e6231bd"
+          },
+          {
+            "file": "backend-design\\README.md",
+            "package": "backend-design",
+            "relative": "README.md",
+            "sha256": "5e709fbea0bba5af7978405bc6a30f256f80b72f7e7534959f25e8f31c9a779f"
+          },
+          {
+            "file": "backend-design\\references\\authorization-matrix.md",
+            "package": "backend-design",
+            "relative": "references/authorization-matrix.md",
+            "sha256": "5414de8355f77bcac99d8f608d1a5e342280a60b0ced916673aba197af6ff3b9"
+          },
+          {
+            "file": "backend-design\\references\\data-integrity-patterns.md",
+            "package": "backend-design",
+            "relative": "references/data-integrity-patterns.md",
+            "sha256": "8fa73d7f3cd47845d25911c3ffe82207c0da62e7d07879fb5931aeafe5a0ed0b"
+          },
+          {
+            "file": "backend-design\\references\\integration-upload-boundaries.md",
+            "package": "backend-design",
+            "relative": "references/integration-upload-boundaries.md",
+            "sha256": "3bc11e2f77ed7a6c4183b6755897c9f98e945fdab4828eb11b1f8dee1c73eec9"
+          },
+          {
+            "file": "backend-design\\references\\manual-security-review-checklist.md",
+            "package": "backend-design",
+            "relative": "references/manual-security-review-checklist.md",
+            "sha256": "2938d55fd4dd45cc7cbd60b4c64ee2484d2cb30a111254d147f01d50ebbc02b4"
+          },
+          {
+            "file": "backend-design\\references\\operations-recovery.md",
+            "package": "backend-design",
+            "relative": "references/operations-recovery.md",
+            "sha256": "f40b2416953a4cdd13830c52f06759e8417d180cdb19c66716a7fc36afb91b1c"
+          },
+          {
+            "file": "backend-design\\references\\primary-sources.md",
+            "package": "backend-design",
+            "relative": "references/primary-sources.md",
+            "sha256": "ff812268bb5a4af6f804132211505b569607ae3481575c9d9489fb5b3ee0c0ea"
+          },
+          {
+            "file": "backend-design\\references\\rate-limit-verification.md",
+            "package": "backend-design",
+            "relative": "references/rate-limit-verification.md",
+            "sha256": "799654820e69cc7c0a7c694355a7deecb5f641b86075827a95cffcd9e229bb02"
+          },
+          {
+            "file": "backend-design\\references\\security-release-gate.md",
+            "package": "backend-design",
+            "relative": "references/security-release-gate.md",
+            "sha256": "d7625d6d2d3318e83bab4806aff183917f9e58a1a9806d5d4c4d2117a62bdb36"
+          },
+          {
+            "file": "backend-design\\references\\security-testing-playbook.md",
+            "package": "backend-design",
+            "relative": "references/security-testing-playbook.md",
+            "sha256": "55196f8508f73f7710b98fc636141ee9fd87befe6a68589951af87df60212343"
+          },
+          {
+            "file": "backend-design\\scripts\\evaluate-release-gate.mjs",
+            "package": "backend-design",
+            "relative": "scripts/evaluate-release-gate.mjs",
+            "sha256": "e7b7da45c8b6cbb0c5dad3828cdbcce85b73c2fec1cf2b01c91645172084f224"
+          },
+          {
+            "file": "backend-design\\scripts\\evaluate-release-gate.test.mjs",
+            "package": "backend-design",
+            "relative": "scripts/evaluate-release-gate.test.mjs",
+            "sha256": "a347c25fef793dea4c911d34e83ade74678a980de03b18c3a597407b258309c6"
+          },
+          {
+            "file": "backend-design\\scripts\\validate-package.mjs",
+            "package": "backend-design",
+            "relative": "scripts/validate-package.mjs",
+            "sha256": "d71f4878cb47d544238132b5eec8c07172a5e8d902e6802ea0860a1d4863d94e"
+          },
+          {
+            "file": "backend-design\\scripts\\validate-package.test.mjs",
+            "package": "backend-design",
+            "relative": "scripts/validate-package.test.mjs",
+            "sha256": "c461021def2ebc0d35ea96752c6fd30385e32e9bf1de55ef33c456cbf5eaae04"
+          },
+          {
+            "file": "backend-design\\SKILL.md",
+            "package": "backend-design",
+            "relative": "SKILL.md",
+            "sha256": "3a33467af1a7f76cf014f1dc3550a5fc9037ee0e7d6786c82818deb39d59220a"
+          },
+          {
+            "file": "backend-design\\skills\\api-design\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/api-design/SKILL.md",
+            "sha256": "260db4c529a33e6359752e3ada1042f4f5e3377018cd3c0a262ce0450896dd43"
+          },
+          {
+            "file": "backend-design\\skills\\api-rate-limiting\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/api-rate-limiting/SKILL.md",
+            "sha256": "78b722144de8b9259d295eeb3036b0ef813534f1330be400de00ac595e317c43"
+          },
+          {
+            "file": "backend-design\\skills\\authentication-authorization\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/authentication-authorization/SKILL.md",
+            "sha256": "87f960fd6b3e83be95bd2aa33f4122585f21356ab95d06f0edb07569b67191d7"
+          },
+          {
+            "file": "backend-design\\skills\\backend-anti-slop-qa\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/backend-anti-slop-qa/SKILL.md",
+            "sha256": "4f6543658387c11312286ad56922464b56bd7a9f9469297b85045dd02426ffa7"
+          },
+          {
+            "file": "backend-design\\skills\\backend-deployment-operations\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/backend-deployment-operations/SKILL.md",
+            "sha256": "e50820685672bdc8f8a561db0814b5dab352d4ebd2699d480fe52b8a03fc8d42"
+          },
+          {
+            "file": "backend-design\\skills\\backend-integrations\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/backend-integrations/SKILL.md",
+            "sha256": "a90e4be44fad6bf2b6eb01d7fbe117ad7da0d315202c7ddcc610ceb9fcd4e29b"
+          },
+          {
+            "file": "backend-design\\skills\\backend-performance\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/backend-performance/SKILL.md",
+            "sha256": "ff96496a62552dba1f9a22350f6268a63a28fb88063c62e886289d70dcfd7f55"
+          },
+          {
+            "file": "backend-design\\skills\\backend-security-testing\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/backend-security-testing/SKILL.md",
+            "sha256": "e2fe65b38dc52aa020e2c49361815f6f4e86b5d97c75ee6bd2e2b0ea66a74c03"
+          },
+          {
+            "file": "backend-design\\skills\\backend-testing\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/backend-testing/SKILL.md",
+            "sha256": "49e148f24df64462f698412db89a5eaf4ff2624dbf90081ab13430a25ba44e0e"
+          },
+          {
+            "file": "backend-design\\skills\\backup-recovery-data-retention\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/backup-recovery-data-retention/SKILL.md",
+            "sha256": "0f0d3e6b5935037f3ddc8b3d3094bd5d70ff63e848ddd09097a3682d258a7178"
+          },
+          {
+            "file": "backend-design\\skills\\business-logic-validation\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/business-logic-validation/SKILL.md",
+            "sha256": "53f5a3bcd25d22dd282ee5e3c803aebda81d0e4e7d91bd0836a5b5f5f8f71719"
+          },
+          {
+            "file": "backend-design\\skills\\caching-background-jobs\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/caching-background-jobs/SKILL.md",
+            "sha256": "ed23ba8abe6b2dccfee1dba3fed3d2aabd4f08ea1a1ad14d940bd474d0dc208f"
+          },
+          {
+            "file": "backend-design\\skills\\database-engineering\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/database-engineering/SKILL.md",
+            "sha256": "db95f3f1f7cfac760e5342d945a08f491c345c3dee6ae4690d63220994752b9a"
+          },
+          {
+            "file": "backend-design\\skills\\error-handling-logging\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/error-handling-logging/SKILL.md",
+            "sha256": "71df7b498d2cb9a9d0a6e70802cf8c3e9281f0f6883b5adbea7a4b7c566a7fe4"
+          },
+          {
+            "file": "backend-design\\skills\\file-upload-security\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/file-upload-security/SKILL.md",
+            "sha256": "4726c189cc2700ef7c99394a236952a811edee6e3b24d923718c8e07eec88710"
+          },
+          {
+            "file": "backend-design\\skills\\input-validation-output-encoding\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/input-validation-output-encoding/SKILL.md",
+            "sha256": "5563e158c2fad72dea4322d507b27b3c0bc93dc868d17eb21623fa54aa6c6bc1"
+          },
+          {
+            "file": "backend-design\\skills\\manual-security-review\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/manual-security-review/SKILL.md",
+            "sha256": "1ac9fffe759aa881df85b88356f6cca5408dc66dd924a37e8aab9783313979c8"
+          },
+          {
+            "file": "backend-design\\skills\\secrets-configuration\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/secrets-configuration/SKILL.md",
+            "sha256": "778eaa19622162b906f4bf5b714b96da34297b9f6ecdec7e354ab838d8edef43"
+          },
+          {
+            "file": "backend-design\\skills\\security-governance\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/security-governance/SKILL.md",
+            "sha256": "66ade296d733e1755dd7d84f09546bfe5e974be7fc143400bd4ae4ed809305d7"
+          },
+          {
+            "file": "backend-design\\skills\\security-release-gate\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/security-release-gate/SKILL.md",
+            "sha256": "ba6a54e82a5c2f55a158fffd8f093f87b5ce9425bafccaa851db6805b1d013ed"
+          },
+          {
+            "file": "backend-design\\skills\\threat-modeling\\SKILL.md",
+            "package": "backend-design",
+            "relative": "skills/threat-modeling/SKILL.md",
+            "sha256": "0986fe5873caa6a94dc58268b317d4e73d99e483c849c5501b6c85fad493abcf"
+          }
+        ],
+        "outputs": [
+          {
+            "name": "complete-synthetic-only",
+            "expected": 0,
+            "assessment": "PASS WITH EVIDENCE",
+            "exitCode": 0,
+            "issues": [],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "missing-db-manual-review",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-manual-review: current required database evidence missing",
+              "db-manual-review: declared objects not covered by actual inspection records"
+            ],
+            "counts": {
+              "checks": 15,
+              "currentChecks": 15,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "missing-db-schema-integrity",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-schema-integrity: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 15,
+              "currentChecks": 15,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "missing-db-security-permissions",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-security-permissions: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 15,
+              "currentChecks": 15,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "missing-db-query-review",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-query-review: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 15,
+              "currentChecks": 15,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "missing-db-concurrency",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-concurrency: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 15,
+              "currentChecks": 15,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "missing-db-migration-recovery",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-migration-recovery: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 15,
+              "currentChecks": 15,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "missing-db-performance",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-performance: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 15,
+              "currentChecks": 15,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "missing-db-runtime",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-runtime: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 15,
+              "currentChecks": 15,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "missing-db-automated",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-automated: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 15,
+              "currentChecks": 15,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "mismatch-db-runtime-databaseEngine",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "checks[14].databaseEngine: actual tested engine/schema/runtime context must match"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "mismatch-db-runtime-databaseVersion",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "checks[14].databaseVersion: actual tested engine/schema/runtime context must match"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "mismatch-db-runtime-databasePrincipal",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "checks[14].databasePrincipal: actual tested engine/schema/runtime context must match"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "mismatch-db-runtime-schemaRevision",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "checks[14].schemaRevision: actual tested engine/schema/runtime context must match"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "mismatch-db-automated-databaseEngine",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "checks[15].databaseEngine: actual tested engine/schema/runtime context must match"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "mismatch-db-automated-databaseVersion",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "checks[15].databaseVersion: actual tested engine/schema/runtime context must match"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "mismatch-db-automated-databasePrincipal",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "checks[15].databasePrincipal: actual tested engine/schema/runtime context must match"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "mismatch-db-automated-schemaRevision",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "checks[15].schemaRevision: actual tested engine/schema/runtime context must match"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "unknown-engine",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "database.engine: actual known value required",
+              "checks[14].databaseEngine: actual tested engine/schema/runtime context must match",
+              "checks[15].databaseEngine: actual tested engine/schema/runtime context must match"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "unknown-version",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "database.version: actual known value required",
+              "checks[14].databaseVersion: actual tested engine/schema/runtime context must match",
+              "checks[15].databaseVersion: actual tested engine/schema/runtime context must match"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "unknown-schemaRevision",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "database.schemaRevision: actual known value required",
+              "checks[14].schemaRevision: actual tested engine/schema/runtime context must match",
+              "checks[15].schemaRevision: actual tested engine/schema/runtime context must match"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "unknown-runtimePrincipal",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "database.runtimePrincipal: actual known value required",
+              "checks[14].databasePrincipal: actual tested engine/schema/runtime context must match",
+              "checks[15].databasePrincipal: actual tested engine/schema/runtime context must match"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "uncovered-object",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "db-manual-review: declared objects not covered by actual inspection records"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "metadata-stale",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "database.reviewRevision: metadata not bound to current review snapshot"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "missing-backend-manual",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain manual-review: required current evidence missing",
+              "manual-review: declared inspected scope is not covered by source-review records"
+            ],
+            "counts": {
+              "checks": 15,
+              "currentChecks": 15,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "blocked-db-runtime",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "checks[14]: required verification missing",
+              "domain db-runtime: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "zero-db-tests",
+            "expected": 64,
+            "assessment": "INVALID RECORD",
+            "exitCode": 64,
+            "issues": [
+              "checks[15].testCount: invalid executed count"
+            ],
+            "counts": {},
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "open-high-precedence",
+            "expected": 1,
+            "assessment": "FAIL",
+            "exitCode": 1,
+            "issues": [
+              "findings[0]: confirmed blocking finding remains unaccepted and unresolved",
+              "database: actual engine/schema/tooling/runtime-context record missing"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "no-exclusion-db-manual-review",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-manual-review: current required database evidence missing",
+              "db-manual-review: declared objects not covered by actual inspection records"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "no-exclusion-db-security-permissions",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-security-permissions: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "no-exclusion-db-runtime",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-runtime: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "no-exclusion-db-automated",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-automated: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "reviewed-no-performance-impact",
+            "expected": 0,
+            "assessment": "PASS WITH EVIDENCE",
+            "exitCode": 0,
+            "issues": [],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "synthetic-accepted-db-runtime",
+            "expected": 3,
+            "assessment": "CONDITIONAL RISK ACCEPTANCE",
+            "exitCode": 3,
+            "issues": [
+              "Scoped human risk acceptance asserted; validate authority/decision artifacts externally. This is not an unqualified pass."
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 1
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "synthetic-accepted-db-security-permissions",
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "Scoped human risk acceptance asserted; validate authority/decision artifacts externally. This is not an unqualified pass.",
+              "domain db-security-permissions: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 1
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "historical-fix",
+            "expected": 0,
+            "assessment": "PASS WITH EVIDENCE",
+            "exitCode": 0,
+            "issues": [],
+            "counts": {
+              "checks": 17,
+              "currentChecks": 16,
+              "historicalChecks": 1,
+              "findings": 1,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "historical-cannot-cover-db-review",
+            "expected": 2,
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "domain db-manual-review: current required database evidence missing",
+              "db-manual-review: declared objects not covered by actual inspection records"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 15,
+              "historicalChecks": 1,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "privileged-extra-provenance-gap",
+            "expected": 0,
+            "assessment": "PASS WITH EVIDENCE",
+            "exitCode": 0,
+            "issues": [],
+            "counts": {
+              "checks": 17,
+              "currentChecks": 17,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          }
+        ],
+        "clean": {
+          "ok": true,
+          "files": 34,
+          "skills": 16,
+          "specialists": 15,
+          "references": 11,
+          "localLinks": 157,
+          "backendLinks": 16,
+          "issues": []
+        },
+        "crlf": {
+          "ok": true,
+          "files": 34,
+          "skills": 16,
+          "specialists": 15,
+          "references": 11,
+          "localLinks": 157,
+          "backendLinks": 16,
+          "issues": []
+        },
+        "cli": [
+          {
+            "name": "complete-synthetic-only",
+            "exit": 0,
+            "out": {
+              "assessment": "PASS WITH EVIDENCE",
+              "exitCode": 0,
+              "issues": [],
+              "counts": {
+                "checks": 16,
+                "currentChecks": 16,
+                "historicalChecks": 0,
+                "findings": 0,
+                "acceptedFindings": 0
+              },
+              "provisional": true,
+              "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+            }
+          },
+          {
+            "name": "open-high-precedence",
+            "exit": 1,
+            "out": {
+              "assessment": "FAIL",
+              "exitCode": 1,
+              "issues": [
+                "findings[0]: confirmed blocking finding remains unaccepted and unresolved",
+                "database: actual engine/schema/tooling/runtime-context record missing"
+              ],
+              "counts": {
+                "checks": 16,
+                "currentChecks": 16,
+                "historicalChecks": 0,
+                "findings": 1,
+                "acceptedFindings": 0
+              },
+              "provisional": true,
+              "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+            }
+          },
+          {
+            "name": "blocked-db-runtime",
+            "exit": 2,
+            "out": {
+              "assessment": "INCOMPLETE",
+              "exitCode": 2,
+              "issues": [
+                "checks[14]: required verification missing",
+                "domain db-runtime: current required database evidence missing"
+              ],
+              "counts": {
+                "checks": 16,
+                "currentChecks": 16,
+                "historicalChecks": 0,
+                "findings": 0,
+                "acceptedFindings": 0
+              },
+              "provisional": true,
+              "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+            }
+          },
+          {
+            "name": "synthetic-accepted-db-runtime",
+            "exit": 3,
+            "out": {
+              "assessment": "CONDITIONAL RISK ACCEPTANCE",
+              "exitCode": 3,
+              "issues": [
+                "Scoped human risk acceptance asserted; validate authority/decision artifacts externally. This is not an unqualified pass."
+              ],
+              "counts": {
+                "checks": 16,
+                "currentChecks": 16,
+                "historicalChecks": 0,
+                "findings": 1,
+                "acceptedFindings": 1
+              },
+              "provisional": true,
+              "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+            }
+          },
+          {
+            "name": "zero-db-tests",
+            "exit": 64,
+            "out": {
+              "assessment": "INVALID RECORD",
+              "exitCode": 64,
+              "issues": [
+                "checks[15].testCount: invalid executed count"
+              ],
+              "counts": {},
+              "provisional": true,
+              "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+            }
+          }
+        ]
+      },
+      "initialSqlite": {
+        "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+        "sqlite": "3.53.1",
+        "independentChecks": [
+          {
+            "case": "fraction",
+            "result": "rejected; original balance preserved"
+          },
+          {
+            "case": "overflow",
+            "result": "rejected; original balance preserved"
+          },
+          {
+            "case": "null",
+            "result": "rejected; original balance preserved"
+          },
+          {
+            "case": "negative",
+            "result": "rejected; original balance preserved"
+          },
+          {
+            "case": "valid transfer plus changed-payload replay",
+            "result": "one durable effect, conserved total"
+          },
+          {
+            "case": "invalid tenant relationship",
+            "result": "rejected without operation record"
+          },
+          {
+            "case": "actual fixture catalog checks",
+            "result": "foreign keys enabled; checks clean"
+          }
+        ]
+      },
+      "followup": {
+        "dir": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\independent-db-followup-hb6CjH",
+        "node": "v26.12.1",
+        "hashes": {
+          "database-design/skills/backup-recovery/SKILL.md": "1fbe51622cadc26eaefd59d6da07cc58d415c8061222afcef95d6256ae912dae",
+          "database-design/references/backup-recovery-checklist.md": "bc22c4375759bbad041998745229e33dda77bc5c3031d6d69a8d9b2ee992273f",
+          "database-design/references/database-release-gate.md": "c1268929941208053840aed7740b3478d9a1587aa4aad9e1ca689ec84a53a95a",
+          "database-design/scripts/check-database-review.mjs": "4bf08a8fa131663575ce30bfd15a4063df0afd6a3cabdce1a053f86d035b0928",
+          "database-design/scripts/validate-package.mjs": "aeb941b0dd05f6696f926cffa7c3874363c9fe6a518e78ced2f83eda3baeacb9",
+          "backend-design/scripts/evaluate-release-gate.mjs": "e7b7da45c8b6cbb0c5dad3828cdbcce85b73c2fec1cf2b01c91645172084f224"
+        },
+        "outputs": [
+          {
+            "name": "baseline",
+            "assessment": "PASS WITH EVIDENCE",
+            "exitCode": 0,
+            "issues": [],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "completed-source-review-plus-accepted-control",
+            "assessment": "CONDITIONAL RISK ACCEPTANCE",
+            "exitCode": 3,
+            "issues": [
+              "Scoped human risk acceptance asserted; validate authority/decision artifacts externally. This is not an unqualified pass."
+            ],
+            "counts": {
+              "checks": 17,
+              "currentChecks": 17,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 1
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "completed-source-review-plus-open-control",
+            "assessment": "FAIL",
+            "exitCode": 1,
+            "issues": [
+              "checks[16]: required control failed without a linked valid exception",
+              "findings[0]: confirmed blocking finding remains unaccepted and unresolved"
+            ],
+            "counts": {
+              "checks": 17,
+              "currentChecks": 17,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "acceptance-cannot-waive-missing-db-manual-review",
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "Scoped human risk acceptance asserted; validate authority/decision artifacts externally. This is not an unqualified pass.",
+              "domain db-manual-review: current required database evidence missing",
+              "db-manual-review: declared objects not covered by actual inspection records"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 1
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "acceptance-cannot-waive-blocked-db-manual-review",
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "checks[7]: required verification missing",
+              "domain db-manual-review: current required database evidence missing",
+              "db-manual-review: declared objects not covered by actual inspection records"
+            ],
+            "counts": {
+              "checks": 17,
+              "currentChecks": 17,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 1
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "acceptance-cannot-waive-failed-db-manual-review",
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "Scoped human risk acceptance asserted; validate authority/decision artifacts externally. This is not an unqualified pass.",
+              "domain db-manual-review: current required database evidence missing",
+              "db-manual-review: declared objects not covered by actual inspection records"
+            ],
+            "counts": {
+              "checks": 17,
+              "currentChecks": 17,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 1
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "acceptance-cannot-waive-missing-db-security-permissions",
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "Scoped human risk acceptance asserted; validate authority/decision artifacts externally. This is not an unqualified pass.",
+              "domain db-security-permissions: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 16,
+              "currentChecks": 16,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 1
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "acceptance-cannot-waive-blocked-db-security-permissions",
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "checks[9]: required verification missing",
+              "domain db-security-permissions: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 17,
+              "currentChecks": 17,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 1
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "acceptance-cannot-waive-failed-db-security-permissions",
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "Scoped human risk acceptance asserted; validate authority/decision artifacts externally. This is not an unqualified pass.",
+              "domain db-security-permissions: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 17,
+              "currentChecks": 17,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 1
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "acceptance-expired",
+            "assessment": "FAIL",
+            "exitCode": 1,
+            "issues": [
+              "checks[16]: required control failed without a linked valid exception",
+              "findings[0]: confirmed blocking finding remains unaccepted and unresolved",
+              "acceptance: stale revision or expired decision"
+            ],
+            "counts": {
+              "checks": 17,
+              "currentChecks": 17,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "acceptance-unrelated-current-failure",
+            "assessment": "FAIL",
+            "exitCode": 1,
+            "issues": [
+              "checks[17]: required control failed without a linked valid exception",
+              "findings[1]: confirmed blocking finding remains unaccepted and unresolved"
+            ],
+            "counts": {
+              "checks": 18,
+              "currentChecks": 18,
+              "historicalChecks": 0,
+              "findings": 2,
+              "acceptedFindings": 1
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "acceptance-cannot-waive-runtime-gap",
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "checks[14]: required verification missing",
+              "domain db-runtime: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 17,
+              "currentChecks": 17,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 1
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "acceptance-cannot-waive-role-mismatch",
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "Scoped human risk acceptance asserted; validate authority/decision artifacts externally. This is not an unqualified pass.",
+              "checks[14].databasePrincipal: actual tested engine/schema/runtime context must match"
+            ],
+            "counts": {
+              "checks": 17,
+              "currentChecks": 17,
+              "historicalChecks": 0,
+              "findings": 1,
+              "acceptedFindings": 1
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "historical-review-does-not-count",
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "Scoped human risk acceptance asserted; validate authority/decision artifacts externally. This is not an unqualified pass.",
+              "domain db-security-permissions: current required database evidence missing"
+            ],
+            "counts": {
+              "checks": 17,
+              "currentChecks": 16,
+              "historicalChecks": 1,
+              "findings": 1,
+              "acceptedFindings": 1
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          },
+          {
+            "name": "overdue-restore-check-gap",
+            "assessment": "INCOMPLETE",
+            "exitCode": 2,
+            "issues": [
+              "checks[16]: required verification missing"
+            ],
+            "counts": {
+              "checks": 17,
+              "currentChecks": 17,
+              "historicalChecks": 0,
+              "findings": 0,
+              "acceptedFindings": 0
+            },
+            "provisional": true,
+            "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+          }
+        ],
+        "cli": [
+          {
+            "name": "completed-source-review-plus-accepted-control",
+            "exit": 3,
+            "out": {
+              "assessment": "CONDITIONAL RISK ACCEPTANCE",
+              "exitCode": 3,
+              "issues": [
+                "Scoped human risk acceptance asserted; validate authority/decision artifacts externally. This is not an unqualified pass."
+              ],
+              "counts": {
+                "checks": 17,
+                "currentChecks": 17,
+                "historicalChecks": 0,
+                "findings": 1,
+                "acceptedFindings": 1
+              },
+              "provisional": true,
+              "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+            }
+          },
+          {
+            "name": "completed-source-review-plus-open-control",
+            "exit": 1,
+            "out": {
+              "assessment": "FAIL",
+              "exitCode": 1,
+              "issues": [
+                "checks[16]: required control failed without a linked valid exception",
+                "findings[0]: confirmed blocking finding remains unaccepted and unresolved"
+              ],
+              "counts": {
+                "checks": 17,
+                "currentChecks": 17,
+                "historicalChecks": 0,
+                "findings": 1,
+                "acceptedFindings": 0
+              },
+              "provisional": true,
+              "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+            }
+          },
+          {
+            "name": "acceptance-cannot-waive-failed-db-security-permissions",
+            "exit": 2,
+            "out": {
+              "assessment": "INCOMPLETE",
+              "exitCode": 2,
+              "issues": [
+                "Scoped human risk acceptance asserted; validate authority/decision artifacts externally. This is not an unqualified pass.",
+                "domain db-security-permissions: current required database evidence missing"
+              ],
+              "counts": {
+                "checks": 17,
+                "currentChecks": 17,
+                "historicalChecks": 0,
+                "findings": 1,
+                "acceptedFindings": 1
+              },
+              "provisional": true,
+              "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+            }
+          },
+          {
+            "name": "overdue-restore-check-gap",
+            "exit": 2,
+            "out": {
+              "assessment": "INCOMPLETE",
+              "exitCode": 2,
+              "issues": [
+                "checks[16]: required verification missing"
+              ],
+              "counts": {
+                "checks": 17,
+                "currentChecks": 17,
+                "historicalChecks": 0,
+                "findings": 0,
+                "acceptedFindings": 0
+              },
+              "provisional": true,
+              "limitation": "Supplied database/backend records only. Verify actual engine, roles, artifacts, actors and approval authority externally. No production action is authorized."
+            }
+          }
+        ],
+        "sourceMatchesSnapshot": true
+      },
+      "followupSourceHashesMatched": true,
+      "findings": [
+        {
+          "id": "DB-REVIEW-1",
+          "severity": "P3",
+          "issue": "Periodic restore-test cadence, owner, freshness and next-due evidence were insufficiently explicit.",
+          "resolution": "Backup-recovery skill and checklist now require owner-approved recurring cadence, accountable owner, last/next dates, freshness and change triggers.",
+          "status": "Fixed and independently rechecked"
+        },
+        {
+          "id": "DB-REVIEW-2",
+          "severity": "P3",
+          "issue": "Review completion and a discovered failed source control were ambiguous in risk-acceptance records.",
+          "resolution": "Release guidance separates completed inspection rows from separately recorded failed controls and linked findings. Added regression: accepted failed control remains conditional; absent or failed mandatory inspection remains incomplete.",
+          "status": "Fixed and independently rechecked"
+        }
+      ]
+    },
+    "limitations": [
+      "No application engine, ORM, migration tooling or deployment was supplied.",
+      "No live permissions/RLS, pooled tenant context, competing transactions, actual migration/restore, retention job or representative workload was exercised.",
+      "The review helper validates supplied record consistency; it cannot authenticate reviewer identity, artifact truth or risk-acceptance authority.",
+      "Host skill installation and automatic discovery were not performed or tested.",
+      "Official skill-creator validation remains blocked by missing PyYAML.",
+      "A teaching SQLite fixture is not evidence for an application using another engine or server security model."
+    ]
+  },
+  "evidenceStatus": "historical-snapshot",
+  "supersededBy": "SOFTWARE-QUALITY-VERIFICATION.json"
+}
